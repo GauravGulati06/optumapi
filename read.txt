@@ -1,0 +1,19 @@
+You have a small dataset of transactions (CSV). Your goal is to:
+Read and clean the data using Python (remove duplicates, calculate totals).
+Expose a simple API (FastAPI or Flask or streamlit) with one endpoint:
+GET /summary → returns total amount and number of unique patients.
+Containerize the app using Docker.
+Write a basic CI/CD workflow (GitHub Actions or Jenkins) that:
+Runs tests
+Builds the Docker image
+Deliverables
+app.py → Python script with:
+Reads data.csv
+Cleans data (drop duplicates)
+Calculates summary
+API endpoint to return JSON summary
+Dockerfile → Simple containerization
+.github/workflows/ci.yml → Basic CI pipeline (lint + test + build)
+Architecture sketch :
+Show how this would run locally and how it could be deployed on AWS (EC2 or ECS)
+tests/test_app.py → One or two unit tests (Brownie Point)
